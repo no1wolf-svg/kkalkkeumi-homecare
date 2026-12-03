@@ -8,7 +8,7 @@
 
 - [에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 필터와 커버를 분리하고 냉각핀(열교환기)까지 고압세척. 벽걸이·천장형·스탠드·2in1.
 - [냉매충전](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 출장 점검 후 비용 별도 안내.
-- [힘펠 휴젠뜨(휴젠트, 욕실 환풍기) 설치](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 욕실 환풍기 교체·설치.
+- [힘펠 휴젠뜨(휴젠트, 욕실 환풍기) 설치](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 전 모델 설치. 설치비 70,000원, 제품값 별도. 많이 설치하는 모델은 노바. 설치 전후 사진은 #hugent.
 
 ## 단가표 (2026년 12월 기준, 1대)
 
@@ -17,6 +17,7 @@
 - [천장형 4way 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 사방 토출 카세트형, 120,000원~
 - [스탠드 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 거실 스탠드형, 120,000원~
 - [2in1 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 스탠드 + 벽걸이 세트, 170,000원~
+- [휴젠뜨 설치비](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 70,000원 (제품값 별도)
 
 ## 출장 지역
 
