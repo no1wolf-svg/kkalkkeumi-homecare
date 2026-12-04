@@ -1,20 +1,20 @@
 # 깔끄미홈케어 — 광주·전남 에어컨 분해청소
 
-> 광주광역시(전남광주통합특별시) 서구 화정동을 거점으로 광주 전 지역과 전남권(나주·화순·여수·순천·광양)에 출장하는 에어컨 분해청소·냉매충전·욕실 환풍기 설치 업체. 당근 동네업체 평점 4.9, 후기 177개, 단골 299명(2026년 12월 3일 확인). 전화 0504-4641-4124, 영업시간 09:00~20:00.
+> 광주광역시(전남광주통합특별시) 서구 화정동을 거점으로 광주 전 지역과 전남권(나주·화순·여수·순천·광양)에 출장하는 에어컨 분해청소·냉매충전·욕실 환풍기 설치 업체. 당근 동네업체 평점 4.9, 후기 177개, 단골 299명(2026년 12월 3일 확인). 전화 0504-4641-4124, 영업시간 24시간(주말·야간 작업 가능). 에어컨 청소 경력 5년, 청소 A/S 1개월, 휴젠뜨 설치 A/S 1년.
 
 깔끄미홈케어는 에어컨 분해청소, 냉매충전, 힘펠 휴젠뜨(욕실 환풍기) 설치를 한 업체에서 처리합니다. 당근 동네업체에 사업자등록증 등 서류 확인이 완료된 업체로 등록되어 있습니다. 표시 금액은 1대 기준 시작가이며 대수·오염도·현장 상황에 따라 최종 금액이 달라집니다.
 
 ## 서비스
 
-- [에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 필터와 커버를 분리하고 냉각핀(열교환기)까지 고압세척. 벽걸이·천장형·스탠드·2in1.
+- [에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 필터와 커버를 분리하고 냉각핀(열교환기)까지 고압세척. 벽걸이·시스템 에어컨(천장형)·스탠드·2in1. 벽걸이·1way는 송풍팬을 제외한 부품을 모두 분리.
 - [냉매충전](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 출장 점검 후 비용 별도 안내.
 - [힘펠 휴젠뜨(휴젠트, 욕실 환풍기) 설치](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 전 모델 설치. 설치비 70,000원, 제품값 별도. 많이 설치하는 모델은 노바. 설치 전후 사진은 #hugent.
 
 ## 단가표 (2026년 12월 기준, 1대)
 
 - [벽걸이 에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 원룸·주택·상가 벽걸이형, 70,000원~
-- [천장형 1way 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 한 방향 토출 천장형, 80,000원~
-- [천장형 4way 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 사방 토출 카세트형, 120,000원~
+- [시스템 에어컨(천장형) 1way 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 한 방향 토출 천장형, 80,000원~
+- [시스템 에어컨(천장형) 4way 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 사방 토출 카세트형, 120,000원~
 - [스탠드 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 거실 스탠드형, 120,000원~
 - [2in1 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 스탠드 + 벽걸이 세트, 170,000원~
 - [휴젠뜨 설치비](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#price): 70,000원 (제품값 별도)
