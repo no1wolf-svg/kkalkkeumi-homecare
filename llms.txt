@@ -6,7 +6,7 @@
 
 ## 서비스
 
-- [에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 필터와 커버를 분리하고 냉각핀(열교환기)까지 고압세척. 벽걸이·시스템 에어컨(천장형)·스탠드·2in1. 벽걸이·1way는 송풍팬을 제외한 부품을 모두 분리.
+- [에어컨 분해청소](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 필터와 커버를 분리하고 냉각핀(열교환기)까지 고압세척. 벽걸이·시스템 에어컨(천장형)·스탠드·2in1. 벽걸이·1way는 송풍팬을 제외한 부품을 모두 분리(송풍팬은 빼면 냉각핀을 들어 올려야 해 냉매 누설·조립 불량 소음 위험이 있어 장착 상태로 세척).
 - [냉매충전](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 출장 점검 후 비용 별도 안내.
 - [힘펠 휴젠뜨(휴젠트, 욕실 환풍기) 설치](https://no1wolf-svg.github.io/kkalkkeumi-homecare/#service): 전 모델 설치. 설치비 70,000원, 제품값 별도. 많이 설치하는 모델은 노바. 설치 전후 사진은 #hugent.
 - [휴젠뜨 설치 안내 페이지](https://no1wolf-svg.github.io/kkalkkeumi-hugent/): 팔레뜨·노바·휴젠뜨3 모델 비교, 설치비 70,000원(천장 타공·철거·시운전 포함, 제품값 별도), 설치 30분~1시간, FAQ.

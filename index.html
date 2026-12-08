@@ -206,6 +206,14 @@
         },
         {
           "@type": "Question",
+          "name": "송풍팬은 왜 빼지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "송풍팬을 빼려면 냉각핀(열교환기)을 들어 올려야 합니다. 이때 냉각핀 쪽에 미세한 크랙이 생기면 냉매(가스)가 샐 수 있고, 다시 끼울 때 조금만 덜 맞물려도 소리가 나거나 팬이 깨질 수 있습니다. 그래서 깔끄미는 송풍팬을 빼지 않고, 장착된 상태에서 안쪽까지 최대한 세척합니다. 나머지 부품은 모두 분리합니다."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "에어컨 청소 경력은 얼마나 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -397,6 +405,15 @@
   td.name{ font-weight: 700; }
   td.name small{ display: block; font-weight: 500; font-size: 12.5px; color: var(--ink-mute); margin-top: 2px; }
   td.price{ text-align: right; font-weight: 820; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .band{ margin-top: 18px; background: #fff; border: 1px solid #e3e8e6; border-radius: 16px; padding: 18px; }
+  .band h3{ margin: 0 0 10px; font-size: 17px; }
+  .band table{ width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  .band th, .band td{ text-align: left; padding: 10px 8px; border-top: 1px solid #edf0ef; vertical-align: top; }
+  .band td.name{ font-weight: 800; white-space: nowrap; }
+  .band tr.me td{ background: #eef7f5; }
+  .band .tag{ display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: #10544d; color: #fff; font-size: 11.5px; }
+  .band p{ margin: 12px 0 0; font-size: 14px; color: #44514e; }
+  .band .ask{ background: #f6f3ec; border-radius: 12px; padding: 10px 12px; }
   .price-note{
     background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius);
     padding: 18px 20px; font-size: 13.5px; color: var(--ink-soft);
@@ -611,7 +628,7 @@
           <ul>
             <li>필터·커버 분리 후 냉각핀(열교환기) 고압세척</li>
             <li>송풍구 안쪽 곰팡이 제거와 살균</li>
-            <li>벽걸이·1way는 송풍팬을 제외한 부품 모두 분리</li>
+            <li>벽걸이·1way는 송풍팬을 제외한 부품 모두 분리 <a href="#faq-fan">(송풍팬을 빼지 않는 이유)</a></li>
             <li>4way는 판넬·내부 부품 분해·조립까지 (카세트 탈거 없음)</li>
             <li>청소 A/S 1개월</li>
             <li>완전 건조 후 조립·시운전</li>
@@ -684,6 +701,20 @@
             <li>냉매충전은 출장 점검 후 비용을 별도로 안내합니다.</li>
           </ul>
         </div>
+      </div>
+
+      <div class="band">
+        <h3>분해 범위로 보면, 깔끄미는 여기입니다</h3>
+        <table>
+          <thead><tr><th scope="col">구간</th><th scope="col">어디까지</th></tr></thead>
+          <tbody>
+            <tr><td class="name">간이 청소</td><td>필터·앞 커버만 열고 닦기</td></tr>
+            <tr class="me"><td class="name">분해 청소 <span class="tag">깔끄미</span></td><td>송풍팬을 제외한 부품을 모두 분리하고, 냉각핀(열교환기)·송풍구 안쪽까지 고압세척. 송풍팬은 장착된 상태로 안쪽까지 최대한 세척</td></tr>
+            <tr><td class="name">완전 분해</td><td>송풍팬·드레인팬까지 빼서 세척. 시간이 길고 가격이 높음</td></tr>
+          </tbody>
+        </table>
+        <p>송풍팬을 빼려면 냉각핀을 들어 올려야 해서, 미세한 크랙으로 냉매가 새거나 다시 끼울 때 소음·파손이 생길 수 있습니다. 그래서 깔끄미는 송풍팬을 빼지 않습니다. <a href="#faq-fan">자세히</a></p>
+        <p class="ask"><b>어느 업체든 예약 전에 물어보세요</b> ① 어디까지 분리하나요? ② 송풍팬은 빼나요? 뺀다면 A/S는요? ③ 추가요금이 붙는 경우가 있나요?</p>
       </div>
     </div>
   </section>
@@ -842,6 +873,11 @@
           <div class="a"><p>벽걸이와 시스템 에어컨(천장형) 1way는 송풍팬을 제외한 부품을 모두 분리해 세척합니다. 4way는 판넬·덮개와 분리 가능한 내부 부품을 분해하며, 카세트 본체는 떼어내지 않습니다.</p></div>
         </details>
 
+        <details class="qa" id="faq-fan">
+          <summary>송풍팬은 왜 빼지 않나요?</summary>
+          <div class="a"><p>송풍팬을 빼려면 냉각핀(열교환기)을 들어 올려야 합니다. 이때 냉각핀 쪽에 미세한 크랙이 생기면 냉매(가스)가 샐 수 있고, 다시 끼울 때 조금만 덜 맞물려도 소리가 나거나 팬이 깨질 수 있습니다. 그래서 깔끄미는 송풍팬을 빼지 않고, 장착된 상태에서 안쪽까지 최대한 세척합니다. 나머지 부품은 모두 분리합니다.</p></div>
+        </details>
+
         <details class="qa">
           <summary>에어컨 청소 경력은 얼마나 되나요?</summary>
           <div class="a"><p>에어컨 청소 경력 5년입니다.</p></div>
@@ -860,6 +896,7 @@
         <a class="cta-tel" href="tel:050446414124">0504-4641-4124</a>
         <div class="cta-actions">
           <a class="btn btn-white" href="tel:050446414124">📞 전화 걸기</a>
+          <a class="btn btn-line" href="sms:050446414124?&amp;body=%EA%B9%94%EB%81%84%EB%AF%B8%ED%99%88%EC%BC%80%EC%96%B4%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%B2%AD%EC%86%8C%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%EA%B8%B0%EC%A2%85%3A%20%0A%EB%8C%80%EC%88%98%3A%20%0A%EB%8F%99%EB%84%A4%3A%20">💬 문자로 문의</a>
           <a class="btn btn-line" href="https://m.place.naver.com/place/2084862474/home" target="_blank" rel="noopener">네이버 플레이스 보기</a>
           <a class="btn btn-line" href="https://m.blog.naver.com/no3wolf" target="_blank" rel="noopener">시공 사진 보기 (블로그)</a>
         </div>
@@ -896,5 +933,6 @@
 </nav>
 
 <script>(function(){var A="https://bizcare.ilgamjangteo.workers.dev",C="a331f12373";document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href^='tel:'],a[href^='sms:']");if(a)try{fetch(A+"/pub/hit?c="+C+"&k="+(a.getAttribute("href").indexOf("sms:")===0?"sms":"tel")+"&p=home",{mode:"no-cors",keepalive:true})}catch(x){}})})();</script>
+<script>function kkOpen(){var d=location.hash&&document.querySelector(location.hash);if(d&&d.tagName=="DETAILS")d.open=true}addEventListener("hashchange",kkOpen);kkOpen();</script>
 </body>
 </html>
